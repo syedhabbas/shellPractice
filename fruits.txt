@@ -1,0 +1,10 @@
+apple
+banana
+cherry
+grapes
+lemon
+apple
+banana
+cherry
+cherry
+
