@@ -7,8 +7,8 @@ echo "Length of variable name : ${#name}"
 
 app="payment service"
 
-echo "Double quotes expand: $app"
-echo 'Single quores do not : $app'
+echo "Double quotes display variable value: $app"
+echo 'Single quores do not display variable value: $app'
 
 echo "Baces mark the name : ${app}_v2"
 
