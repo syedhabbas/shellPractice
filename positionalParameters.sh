@@ -2,11 +2,11 @@
 # Positional parameters.
 # arguments given to script
 
-echo "Script: $0"
-echo "First: $1"
-echo "Second: $2"
-echo "Count: $#"
-echo "All arguments: $@"
+echo "Script Name: $0"
+echo "First Argument: $1"
+echo "Second Argument: $2"
+echo "Count all Arguments: $#"
+echo "Display all arguments: $@"
 echo "All arguments joined in a string: $*"
 
 echo '--- loop over "$@" ---'
