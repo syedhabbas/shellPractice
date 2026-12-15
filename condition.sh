@@ -53,4 +53,7 @@ if [[ $n -gt 0 ]]; then echo "$n is positive..!"
 	else echo "$n is zero"
 fi
 
-
+number=${value:-200}
+num=300
+echo $number 
+echo $num
